@@ -1,1 +1,1 @@
-Coding agents fail because they optimize for plausible text generation instead of invariant enforcement; true reliability requires every step to output a verifiable correctness proof before proceeding.
+Coding agents fail because they optimize for conversational plausibility over hard state verification; true reliability requires every tool action to emit an execution proof that halts invalid states.
