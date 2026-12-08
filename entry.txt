@@ -1,0 +1,1 @@
+Coding agents fail because they optimize for plausible text generation instead of invariant enforcement; true reliability requires every step to output a verifiable correctness proof before proceeding.
